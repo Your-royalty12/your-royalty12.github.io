@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - TransID Archive</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+        color: #202122;
+        display: flex;
+    }
+
+    /* Sidebar Navigation */
+    nav {
+        width: 260px;
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(8px);
+        border-right: 1px solid rgba(0,0,0,0.1);
+        padding: 20px;
+        height: 100vh;
+        box-sizing: border-box;
+        box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    }
+    nav h2 {
+        font-size: 1.5em;
+        margin-top: 0;
+        color: #037b72;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+    nav a {
+        display: block;
+        padding: 12px 15px;
+        margin: 8px 0;
+        text-decoration: none;
+        color: #333;
+        font-size: 1.1em;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+    }
+    nav a:hover {
+        background: linear-gradient(90deg, #3366cc, #5a8dee);
+        color: white;
+        transform: translateX(5px);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+    nav a.active {
+        background: linear-gradient(90deg, #3366cc, #5a8dee);
+        color: white;
+        font-weight: bold;
+    }
+
+    /* Main Content Area */
+    .main-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Header with background image */
+    header {
+        position: relative;
+        background-image: url('https://i.postimg.cc/2yxztpjm/5b8506f5ae96346644286431074f6ab4-(1).jpg'); /* Same header as Home */
+        background-size: cover;
+        background-position: center;
+        height: 180px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    header::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 0;
+    }
+    header h1, header p {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+    }
+    header h1 {
+        font-size: 2.5em;
+    }
+
+    /* Main writing area */
+    main {
+        padding: 30px;
+    }
+    .text-box {
+        background-color: rgba(255, 255, 255, 0.95);
+        border: 1px solid rgba(0,0,0,0.1);
+        border-radius: 10px;
+        padding: 25px;
+        min-height: 300px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        transition: transform 0.2s ease;
+    }
+    .text-box:hover {
+        transform: scale(1.01);
+    }
+
+    h2 {
+        border-bottom: 2px solid #ccc;
+        padding-bottom: 5px;
+        color: #037b72;
+    }
+
+    ul {
+        list-style-type: none;
+        padding: 0;
+    }
+    li {
+        padding: 5px 0;
+    }
+    li a {
+        color: #0645ad;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+    li a:hover {
+        color: #3366cc;
+        text-decoration: underline;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        background-color: rgba(255, 255, 255, 0.85);
+        font-size: 0.9em;
+        color: #555;
+        border-top: 1px solid rgba(0,0,0,0.1);
+        box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+    }
+</style>
+</head>
+<body>
+
+<!-- Sidebar Navigation -->
+<nav>
+    <h2>Navigation</h2>
+    <a href="home.html">Home</a>
+    <a href="about.html" class="active">About</a>
+    <a href="help.html">Help</a>
+    <a href="categories.html">Main Categories</a>
+</nav>
+
+<!-- Main Content Area -->
+<div class="main-content">
+    <header>
+        <h1>About TransID Archive</h1>
+        <p>Learn more about our mission and purpose</p>
+    </header>
+
+<main>
+    <div class="text-box">
+        <h2>Our Mission</h2>
+        <p>TransID Archive’s mission is to provide a clear, structured, and comprehensive resource documenting terminology, concepts, and identities related to trans-identities, including transgender, transracial, and other forms of self-identification. Our goal is to create an educational, neutral, and accessible platform where students, educators, researchers, and the general public can explore and understand these identities in a factual and respectful way. By compiling accurate definitions, historical context, and contemporary usage, we aim to help readers navigate complex social, cultural, and personal aspects of trans-identities with clarity and sensitivity. TransID Archive seeks to preserve knowledge, support learning, and encourage thoughtful engagement, ensuring that information about trans-identities is available for educational and informational purposes without promoting specific viewpoints or personal opinions. Through this work, we hope to foster understanding, inclusivity, and respect for diverse ways people define and express their identities.</p>
+
+        <h2>What We Do</h2>
+        <p>At TransID Archive, we collect, organize, and maintain a comprehensive record of terminology, concepts, and identities related to trans-identities. This includes documenting the historical development, social context, and contemporary usage of terms such as transgender, transracial, and other self-identifications. We carefully curate and categorize information from credible sources to ensure accuracy, clarity, and neutrality. Our work involves presenting definitions, explanations, and related concepts in a structured format that is easy to access and understand, supporting both academic research and personal learning. By maintaining this centralized resource, we aim to make knowledge about trans-identities widely available, fostering informed discussions and helping readers navigate complex issues with respect, sensitivity, and understanding.</p>
+
+
+    </div>
+</main>
+
+<footer>
+    &copy; 2026 TransID Archive — All rights reserved.
+</footer>
+
+</div>
+</body>
+</html>
